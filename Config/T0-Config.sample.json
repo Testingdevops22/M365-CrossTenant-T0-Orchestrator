@@ -1,0 +1,29 @@
+{
+  "_HowTo": {
+    "1": "Only the values below are needed; every other setting has a built-in default (see Config\\T0-Config.sample.json after the first run).",
+    "2": "SetupComplete = true: nothing is asked except the MASS number, the batch user list (only if several match) and the batch name.",
+    "3": "BatchUserlistFolder: where the batch user lists live. Empty = <home>\\NTT DATA EMEAL\\1Collab-DataGov-NTTDataNorthAmerica - Documents\\Migration Factory - 365\\Audit\\Batch Userlists",
+    "4": "SourceAdminUpn empty = each team script keeps its own source admin default. GroupRemoval.Group empty = group removal step is skipped.",
+    "5": "Keep this file private: the Teams webhook URL lets anyone who has it post to the channel.",
+    "6": "WorkspaceRoot: where T-0 output goes. Empty = C:\\M365-T0\\Workspaces. Keep it OUTSIDE OneDrive (sync locks/time-outs).",
+    "SpoCompatibilityGate": "true = T-0 stops unless SharePoint cross-tenant compatibility is Compatible + GoodToProceed",
+    "DelegationAutoMapping": "true = FullAccess delegations are added with Outlook auto-mapping"
+  },
+  "SetupComplete": true,
+  "WorkspaceRoot": "",
+  "OperatorName": "<Your Name>",
+  "TargetAdminUpn": "<target-admin@yourtenant.com>",
+  "SourceAdminUpn": "",
+  "TeamsWebhookUrl": "<YOUR-TEAMS-WORKFLOWS-WEBHOOK-URL>",
+  "BatchUserlistFolder": "",
+  "RunbookPath": "",
+  "GroupRemoval": {
+    "Group": ""
+  },
+  "OdbRequestProvisioning": false,
+  "OdbMonitorEmailMode": "Display",
+  "ChildScriptsSendTheirOwnEmails": true,
+  "CutoverMonitorMinutes": 720,
+  "SpoCompatibilityGate": true,
+  "DelegationAutoMapping": false
+}
