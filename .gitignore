@@ -1,0 +1,8 @@
+# Real config holds the Teams webhook URL and admin UPNs - never commit it
+Config/T0-Config.json
+# Run output / logs
+Workspaces/
+*.log
+*.transcript.txt
+~$*.xlsx
+.DS_Store
